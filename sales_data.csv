@@ -1,0 +1,36 @@
+Date,Product,Category,Region,Units Sold,Unit Price,Total Sales
+2026-01-01,T-shirt,Clothing,North,10,15,150
+2026-01-02,Mug,Accessories,South,20,8,160
+2026-01-03,Backpack,Bags,East,5,45,225
+2026-01-04,T-shirt,Clothing,North,18,15,270
+2026-01-05,Notebook,Office,South,12,10,120
+2026-01-06,Water Bottle,Accessories,East,14,12,168
+2026-01-07,Backpack,Bags,North,7,45,315
+2026-01-08,T-shirt,Clothing,South,16,15,240
+2026-01-09,Mug,Accessories,East,25,8,200
+2026-01-10,Notebook,Office,North,9,10,90
+2026-01-11,Water Bottle,Accessories,South,11,12,132
+2026-01-12,Backpack,Bags,East,6,45,270
+2026-01-13,T-shirt,Clothing,North,20,15,300
+2026-01-14,Mug,Accessories,South,15,8,120
+2026-01-15,Notebook,Office,East,13,10,130
+2026-01-16,Water Bottle,Accessories,North,10,12,120
+2026-01-17,Backpack,Bags,South,8,45,360
+2026-01-18,T-shirt,Clothing,East,17,15,255
+2026-01-19,Mug,Accessories,North,21,8,168
+2026-01-20,Notebook,Office,South,14,10,140
+2026-01-21,Water Bottle,Accessories,East,9,12,108
+2026-01-22,Backpack,Bags,North,5,45,225
+2026-01-23,T-shirt,Clothing,South,19,15,285
+2026-01-24,Mug,Accessories,East,23,8,184
+2026-01-25,Notebook,Office,North,16,10,160
+2026-01-26,Water Bottle,Accessories,South,13,12,156
+2026-01-27,Backpack,Bags,East,7,45,315
+2026-01-28,T-shirt,Clothing,North,22,15,330
+2026-01-29,Mug,Accessories,South,18,8,144
+2026-01-30,Notebook,Office,East,11,10,110
+2026-01-31,Water Bottle,Accessories,North,15,12,180
+2026-02-01,Backpack,Bags,South,9,45,405
+2026-02-02,T-shirt,Clothing,East,14,15,210
+2026-02-03,Mug,Accessories,North,24,8,192
+2026-02-04,Notebook,Office,South,17,10,170
